@@ -1,5 +1,7 @@
 # The Fourier entropy–influence inequality for symmetric Boolean functions
 
+Zenodo: [doi:10.5281/zenodo.24068930](https://doi.org/10.5281/zenodo.24068930) (all versions).
+
 Yitzchak Shmalo
 
 [Paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [Declarations](DECLARATIONS.md)
